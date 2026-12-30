@@ -1,0 +1,25 @@
+# virtual environment
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# generated databases
+*.sqlite
+*.sqlite3
+*.db
+
+# environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# editor settings
+.vscode/
+.idea/
+
+# operating system files
+.DS_Store
+Thumbs.db
